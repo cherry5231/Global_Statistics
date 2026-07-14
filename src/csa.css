@@ -1,0 +1,173 @@
+
+.maincschart{
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.72);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+    text-align:center;
+}
+
+.maincschart h1{
+
+    font-size:52px;
+
+    color:#12355B;
+
+    margin-bottom:25px;
+}
+
+.maincschart > p{
+
+    max-width:900px;
+
+    margin:0 auto 45px;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#374151;
+}
+
+
+
+.cschart,
+.cschart2,
+.cschart3,
+.cschart4{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    margin:35px auto;
+
+    width:95%;
+    max-width:950px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:all .3s ease;
+}
+
+.cschart:hover,
+.cschart2:hover,
+.cschart3:hover,
+.cschart4:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+}
+
+.cschart h2,
+.cschart2 h2,
+.cschart3 h2,
+.cschart4 h2{
+
+    color:#1565C0;
+
+    font-size:34px;
+
+    margin-bottom:20px;
+}
+
+.cschart p,
+.cschart2 p,
+.cschart3 p,
+.cschart4 p{
+
+    max-width:850px;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#444;
+
+    margin-bottom:25px;
+}
+
+
+.recharts-wrapper{
+
+    margin:0 auto;
+}
+@media (max-width:768px){
+
+.maincschart,
+.cschart,
+.cschart2,
+.cschart3,
+.cschart4{
+
+    width:95%;
+    padding:20px;
+}
+
+.maincschart h1{
+
+    font-size:34px;
+}
+
+.cschart h2,
+.cschart2 h2,
+.cschart3 h2,
+.cschart4 h2{
+
+    font-size:24px;
+}
+
+.cschart p,
+.cschart2 p,
+.cschart3 p,
+.cschart4 p{
+
+    font-size:16px;
+}
+
+.recharts-wrapper{
+
+    margin:auto;
+}
+
+}
+.bgg{
+    min-height:100vh;
+    padding:50px 0;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.20),
+            rgba(0,0,0,.20)
+        ),
+        url("https://ssl.tzoo-img.com/images/blog/legacyblog/uk/wp-content/uploads/2015/06/tzoo.blog_.SEAsia.bali_.061115.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}

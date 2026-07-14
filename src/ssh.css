@@ -1,0 +1,151 @@
+
+.mainsshchart {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px;
+    background: rgba(255,255,255,.72);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+    text-align: center;
+}
+
+.mainsshchart h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #12355B;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.mainsshchart > p {
+    max-width: 900px;
+    margin: 0 auto 45px;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #374151;
+}
+
+
+
+.sshchart,
+.sshchart2,
+.sshchart3,
+.sshchart4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: #ffffff;
+
+    width: 95%;
+    max-width: 950px;
+
+    margin: 35px auto;
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+
+    transition: .3s ease;
+}
+
+.sshchart:hover,
+.sshchart2:hover,
+.sshchart3:hover,
+.sshchart4:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.18);
+}
+
+.sshchart h2,
+.sshchart2 h2,
+.sshchart3 h2,
+.sshchart4 h2 {
+    font-size: 34px;
+    color: #1565C0;
+    margin-bottom: 18px;
+}
+
+.sshchart p,
+.sshchart2 p,
+.sshchart3 p,
+.sshchart4 p {
+    max-width: 850px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.recharts-wrapper {
+    margin: 0 auto;
+}
+
+
+
+@media (max-width:768px){
+
+.mainsshchart{
+    width:95%;
+    padding:20px;
+}
+
+.mainsshchart h1{
+    font-size:34px;
+    line-height:1.25;
+}
+
+.mainsshchart > p{
+    font-size:16px;
+}
+
+.sshchart,
+.sshchart2,
+.sshchart3,
+.sshchart4{
+    width:95%;
+    padding:20px;
+}
+
+.sshchart h2,
+.sshchart2 h2,
+.sshchart3 h2,
+.sshchart4 h2{
+    font-size:24px;
+}
+
+.sshchart p,
+.sshchart2 p,
+.sshchart3 p,
+.sshchart4 p{
+    font-size:16px;
+    line-height:1.7;
+}
+
+.recharts-wrapper{
+    margin:0 auto;
+}
+
+}
+
+
+.sshbackground{
+    min-height:100vh;
+    padding:50px 0;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.20),
+            rgba(0,0,0,.20)
+        ),
+        url("https://i.pinimg.com/736x/1c/be/53/1cbe535e09854637117379b87edcc75a.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}

@@ -1,0 +1,482 @@
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#eef4fb;
+}
+
+
+
+.container{
+    max-width:1600px;
+    margin:20px auto;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+
+
+.imagewrapper{
+    background:
+    linear-gradient(rgba(255,255,255,.82),rgba(255,255,255,.82)),
+    url("https://wallpapers.com/images/hd/twilight-glow-over-earth-98lqkdbr1099n8lo.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    padding:40px;
+}
+
+
+.container2{
+
+    max-width:950px;
+
+    margin:40px auto;
+
+    background:rgba(255,255,255,.65);
+
+    backdrop-filter:blur(8px);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.container2 h1{
+
+    font-size:58px;
+
+    color:#12355B;
+
+    margin-bottom:25px;
+}
+
+.container2 h2{
+
+    font-size:38px;
+
+    color:#12355B;
+
+    margin:30px 0;
+}
+
+.container2 p{
+
+    font-size:22px;
+
+    color:#374151;
+
+    line-height:1.8;
+
+    margin:20px auto;
+
+    max-width:850px;
+}
+
+
+
+.container2 ol,
+.container2 ul{
+
+    display:inline-block;
+
+    text-align:left;
+
+    margin-top:30px;
+
+    font-size:22px;
+
+    line-height:1.8;
+}
+
+
+
+.pi{
+
+    text-align:center;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    margin:40px auto;
+
+    color:#0f172a;
+}
+
+
+.chart,
+.chart2,
+.chart3,
+.chart4,
+.chart5,
+.chart6,
+.chart7,
+.chart8,
+.world{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin:45px auto;
+}
+
+.chart>div,
+.chart2>div,
+.chart3>div,
+.chart4>div,
+.chart5>div,
+.chart6>div,
+.chart7>div,
+.chart8>div,
+.world>div{
+
+    width:450px;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.chart>div:hover,
+.chart2>div:hover,
+.chart3>div:hover,
+.chart4>div:hover,
+.chart5>div:hover,
+.chart6>div:hover,
+.chart7>div:hover,
+.chart8>div:hover,
+.world>div:hover{
+
+    transform:translateY(-8px);
+}
+
+
+.contextfornextpage{
+
+    text-align:center;
+
+    margin-top:70px;
+}
+
+.contextfornextpage p{
+
+    font-size:34px;
+
+    color:#12355B;
+
+    font-weight:bold;
+}
+
+
+.buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:22px;
+
+    margin:50px 0;
+}
+
+.button{
+
+    width:230px;
+
+    height:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    border-radius:15px;
+
+    background:linear-gradient(135deg,#22c55e,#16a34a);
+
+    box-shadow:0 8px 18px rgba(34,197,94,.35);
+
+    transition:.3s;
+}
+
+.button:hover{
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+    transform:translateY(-5px);
+
+    color:white;
+
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+}
+
+.button:visited{
+
+    color:white;
+}
+
+.footer{
+
+    margin-top:80px;
+
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+
+    color:white;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+    border-top:5px solid #38bdf8;
+
+    font-family:"Poppins",sans-serif;
+
+    box-shadow:0 -10px 30px rgba(0,0,0,.25);
+}
+
+.footer p:first-child{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+    margin-bottom:10px;
+}
+
+.footer p:nth-child(2){
+
+    font-size:18px;
+
+    color:#dbeafe;
+
+    margin-bottom:25px;
+
+    font-weight:500;
+}
+
+
+.git,
+.instagram{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    width:60px;
+
+    height:60px;
+
+    margin:0 12px;
+
+    background:white;
+
+    border-radius:50%;
+
+    transition:.35s;
+
+    text-decoration:none;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+.git img,
+.instagram img{
+
+    width:30px;
+
+    height:30px;
+
+    transition:.35s;
+}
+
+.git:hover{
+
+    background:#24292e;
+
+    transform:translateY(-8px) rotate(8deg);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.35);
+}
+
+.git:hover img{
+
+    filter:invert(1);
+}
+
+.instagram:hover{
+
+    background:linear-gradient(
+        45deg,
+        #f58529,
+        #dd2a7b,
+        #8134af,
+        #515bd4
+    );
+
+    transform:translateY(-8px) rotate(-8deg);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.35);
+}
+
+.instagram:hover img{
+
+    filter:brightness(0) invert(1);
+}
+
+/* Copyright */
+
+.footer::after{
+
+    content:"© 2026 Charan • Built with React + TypeScript + Recharts";
+
+    display:block;
+
+    margin-top:35px;
+
+    color:#cbd5e1;
+
+    font-size:15px;
+
+    letter-spacing:.8px;
+}
+@media (max-width:768px){
+
+.container{
+
+    border-width:8px;
+}
+.container2{
+    border-width:8px;
+ 
+}
+
+.h{
+    min-width: auto;
+}
+
+
+.chart,
+.chart2,
+.chart3,
+.chart4,
+.chart5,
+.chart6,
+.chart7,
+.chart8,
+.world{
+
+    width:100%;
+}
+
+.world>div,
+.chart>div,
+.chart2>div,
+.chart3>div,
+.chart4>div,
+.chart5>div,
+.chart6>div,
+.chart7>div,
+.chart8>div{
+
+    width:95%;
+}
+
+.buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+.button{
+
+    width:90%;
+    max-width:300px;
+}
+
+.footer{
+
+    padding:35px 15px;
+}
+
+
+    
+ .h{
+
+    font-size:clamp(2rem,5vw,3.5rem);
+
+    text-align:center;
+
+    color:#12355B;
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    word-break:normal;
+
+    overflow-wrap:break-word;
+
+    padding:0 15px;
+
+    margin-bottom:25px;
+}
+
+    .container2 h1{
+        font-size:34px;
+    }
+}
+
+
+
+.h{
+
+    font-size:60px;
+    font-weight:800;
+    text-align:center;
+    color:#12355B;
+
+    margin:30px 0;
+
+}
+
+

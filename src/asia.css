@@ -1,0 +1,170 @@
+
+.mainasschart{
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.72);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+    text-align:center;
+}
+
+.mainasschart h1{
+
+    font-size:52px;
+
+    color:#12355B;
+
+    margin-bottom:25px;
+}
+
+.mainasschart > p{
+
+    max-width:900px;
+
+    margin:0 auto 45px;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#374151;
+}
+.asschart,
+.asschart2,
+.asschart3,
+.asschart4{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    margin:35px auto;
+
+    width:95%;
+    max-width:950px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:all .3s ease;
+}
+
+.asschart:hover,
+.asschart2:hover,
+.asschart3:hover,
+.asschart4:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+}
+
+.asschart h2,
+.asschart2 h2,
+.asschart3 h2,
+.asschart4 h2{
+
+    color:#1565C0;
+
+    font-size:34px;
+
+    margin-bottom:20px;
+}
+
+.asschart p,
+.asschart2 p,
+.asschart3 p,
+.asschart4 p{
+
+    max-width:850px;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#444;
+
+    margin-bottom:25px;
+}
+
+
+.recharts-wrapper{
+
+    margin:0 auto;
+}
+@media (max-width:768px){
+
+.mainasschart,
+.asschart,
+.asschart2,
+.asschart3,
+.asschart4{
+
+    width:95%;
+    padding:20px;
+}
+
+.mainasschart h1{
+
+    font-size:34px;
+}
+
+.asschart h2,
+.asschart2 h2,
+.asschart3 h2,
+.asschart4 h2{
+
+    font-size:24px;
+}
+
+.asschart p,
+.asschart2 p,
+.asschart3 p,
+.asschart4 p{
+
+    font-size:16px;
+}
+
+.recharts-wrapper{
+
+    margin:auto;
+}
+
+}
+.aze{
+   min-height:100vh;
+    padding:50px 0;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.20),
+            rgba(0,0,0,.20)
+        ),
+        url("https://i.pinimg.com/originals/94/e7/17/94e717cdb182aad39ef0a441560acf23.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
